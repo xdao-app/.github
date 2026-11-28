@@ -10,9 +10,9 @@
 
 <p align="center">
   <a href="https://www.xdao.app"><b>Website</b></a>&nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://www.xdao.app/42161"><b>Launch app</b></a>&nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="https://app.xdao.app"><b>EVM App</b></a>&nbsp;&nbsp;|&nbsp;&nbsp;
   <a href="https://t.me/xdao_ton_bot"><b>Telegram app</b></a>&nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://docs.xdao.app/evm"><b>Docs</b></a>&nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="https://docs.xdao.app"><b>Docs</b></a>&nbsp;&nbsp;|&nbsp;&nbsp;
   <a href="https://x.com/xdaoapp"><b>X</b></a>&nbsp;&nbsp;|&nbsp;&nbsp;
   <a href="https://t.me/xdaoapp"><b>Telegram</b></a>&nbsp;&nbsp;|&nbsp;&nbsp;
   <a href="https://discord.com/invite/xdaoapp"><b>Discord</b></a>
